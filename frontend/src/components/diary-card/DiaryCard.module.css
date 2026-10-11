@@ -1,0 +1,163 @@
+.panel {
+  composes: panel from '../ui.module.css';
+  padding: 14px 17px;
+}
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 9px;
+  color: #16243b;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.25px;
+}
+.entryCount {
+  display: none;
+}
+.list {
+  overflow: hidden;
+  border: 1px solid #e8ebee;
+  border-radius: 9px;
+}
+.entry {
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 7px 10px;
+  border-bottom: 1px solid #edf0f2;
+}
+.entry:last-child {
+  border-bottom: 0;
+}
+.entryEmoji {
+  width: 72px;
+  height: 60px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: transparent;
+  font-size: 41px;
+}
+.entryName {
+  overflow: hidden;
+  color: #18253b;
+  font-size: 14px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.entryMeta {
+  color: #8490a0;
+  font-size: 13px;
+}
+.kcal {
+  flex: 0 0 auto;
+  margin-left: auto;
+  color: #19263b;
+  font-size: 15px;
+}
+.remove {
+  width: 37px;
+  height: 37px;
+  flex: 0 0 auto;
+  margin-left: 17px;
+  border: 1px solid #dfe4e8;
+  border-radius: 7px;
+  background: #fff;
+  color: #667589;
+  cursor: pointer;
+  font-size: 19px;
+  line-height: 1;
+}
+.remove:hover {
+  border-color: #e4a1a1;
+  color: #c15a5a;
+}
+.total {
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 3px;
+  padding: 0 14px;
+  border-radius: 8px;
+  background: #eef3f4;
+  color: #17253a;
+  font-size: 16px;
+}
+.total strong:last-child {
+  font-size: 20px;
+}
+.link {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 18px 3px 0 auto;
+  border: 0;
+  background: transparent;
+  color: #168fa5;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.link span {
+  font-size: 20px;
+}
+.empty {
+  composes: emptyState from '../ui.module.css';
+}
+@media (max-width: 800px) {
+  .panel {
+    padding: 10px;
+    border-radius: 11px;
+  }
+  .heading {
+    margin-bottom: 7px;
+    font-size: 15px;
+  }
+  .list {
+    border-radius: 8px;
+  }
+  .entry {
+    min-height: 45px;
+    gap: 8px;
+    padding: 4px 6px;
+  }
+  .entryEmoji {
+    width: 42px;
+    height: 38px;
+    font-size: 26px;
+  }
+  .entryName {
+    font-size: 10px;
+  }
+  .entryMeta {
+    font-size: 9px;
+  }
+  .kcal {
+    font-size: 10px;
+  }
+  .remove {
+    width: 28px;
+    height: 28px;
+    margin-left: 3px;
+    font-size: 16px;
+  }
+  .total {
+    min-height: 37px;
+    padding: 0 9px;
+    font-size: 11px;
+  }
+  .total strong:last-child {
+    font-size: 12px;
+  }
+  .link {
+    margin-top: 8px;
+    font-size: 11px;
+  }
+}

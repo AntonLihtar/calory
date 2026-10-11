@@ -1,0 +1,215 @@
+.shell {
+  min-height: 100vh;
+}
+.topbar {
+  position: sticky;
+  z-index: 4;
+  top: 0;
+  height: 76px;
+  padding: 0 max(28px, calc((100vw - 1440px) / 2));
+  display: flex;
+  align-items: stretch;
+  gap: 34px;
+  border-bottom: 1px solid #e8eaec;
+  background: rgba(255, 255, 255, 0.97);
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex: 0 0 auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #17243b;
+  cursor: pointer;
+  font-family: Manrope, sans-serif;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.45px;
+  text-decoration: none;
+}
+.brandMark {
+  width: 31px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  color: #2298aa;
+  font-size: 38px;
+  line-height: 1;
+  transform: rotate(-14deg);
+}
+.desktopNav {
+  display: flex;
+  align-items: stretch;
+  gap: 30px;
+}
+.navLink,
+.userButton {
+  position: relative;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  text-decoration: none;
+}
+.navLink {
+  display: flex;
+  align-items: center;
+  padding: 0 4px;
+  color: #3f4b5b;
+  font-size: 14px;
+  font-weight: 500;
+}
+.navLink:hover,
+.userButton:hover {
+  color: #168ca2;
+}
+.navLinkActive {
+  color: #158ba2;
+  font-weight: 700;
+}
+.navLinkActive::after {
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: #1d9ab0;
+  content: '';
+}
+.topbarActions {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-left: auto;
+}
+.syncStatus {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #77818e;
+  font-size: 12px;
+}
+.syncIcon {
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #209cb2;
+  border-radius: 50%;
+  color: #209cb2;
+  font-size: 12px;
+  font-weight: 700;
+}
+.userButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0;
+  color: #485467;
+}
+.userButtonActive {
+  color: #168ca2;
+}
+.avatar {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e8ebee;
+  color: #283449;
+  font-size: 14px;
+  font-weight: 700;
+}
+.userChevron {
+  color: #687383;
+  font-size: 16px;
+}
+.pageContent {
+  width: min(100% - 56px, 1440px);
+  margin: 16px auto 56px;
+}
+.mobileNav {
+  display: none;
+}
+
+@media (max-width: 800px) {
+  .topbar {
+    height: 61px;
+    padding: 0 17px;
+    gap: 0;
+  }
+  .brand {
+    gap: 8px;
+    font-size: 14px;
+  }
+  .brandMark {
+    width: 26px;
+    height: 31px;
+    font-size: 32px;
+  }
+  .desktopNav,
+  .syncStatus,
+  .userChevron {
+    display: none;
+  }
+  .topbarActions {
+    gap: 0;
+  }
+  .avatar {
+    width: 33px;
+    height: 33px;
+  }
+  .pageContent {
+    width: auto;
+    max-width: none;
+    margin: 10px 8px 89px;
+  }
+  .mobileNav {
+    position: fixed;
+    z-index: 5;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 5px 10px calc(5px + env(safe-area-inset-bottom));
+    border-top: 1px solid #e2e5e8;
+    background: rgba(255, 255, 255, 0.98);
+    box-shadow: 0 -5px 15px rgba(26, 42, 61, 0.055);
+  }
+  .mobileNavItem {
+    min-width: 0;
+    min-height: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+    border: 0;
+    border-radius: 9px;
+    background: transparent;
+    color: #758092;
+    cursor: pointer;
+    font-size: 10px;
+    font-weight: 500;
+    text-decoration: none;
+  }
+  .mobileNavItemActive {
+    color: #168da4;
+    font-weight: 700;
+  }
+  .navIcon {
+    height: 23px;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+    line-height: 1;
+  }
+  .iconProducts {
+    font-size: 27px;
+    font-weight: 300;
+  }
+}

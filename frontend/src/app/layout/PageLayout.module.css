@@ -1,0 +1,89 @@
+.contentSection {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.pageHeading {
+  position: relative;
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.pageTitle {
+  margin: 0;
+  color: #15243b;
+  font:
+    800 34px/1.15 Manrope,
+    sans-serif;
+  letter-spacing: -1px;
+}
+.datePicker {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.dateLabel,
+.dateArrow {
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #d9dee4;
+  border-radius: 9px;
+  background: #fff;
+  color: #263449;
+}
+.dateLabel {
+  min-width: 145px;
+  padding: 0 14px;
+  font-size: 13px;
+}
+.dateArrow {
+  width: 38px;
+  cursor: pointer;
+  font-size: 25px;
+  line-height: 1;
+}
+.dateArrow:hover {
+  border-color: #58aabb;
+  color: #168da3;
+}
+@media (max-width: 800px) {
+  .contentSection {
+    gap: 10px;
+  }
+  .pageHeading {
+    min-height: 42px;
+    gap: 8px;
+  }
+  .pageTitle {
+    font-size: 24px;
+    letter-spacing: -0.7px;
+  }
+  .datePicker {
+    gap: 4px;
+  }
+  .dateLabel,
+  .dateArrow {
+    height: 32px;
+    border-radius: 8px;
+  }
+  .dateLabel {
+    min-width: 0;
+    padding: 0 9px;
+    font-size: 10px;
+    white-space: nowrap;
+  }
+  .dateArrow {
+    width: 31px;
+    font-size: 22px;
+  }
+}
+@media (min-width: 801px) {
+  .pageHeading .datePicker {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}

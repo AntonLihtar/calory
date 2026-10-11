@@ -1,0 +1,286 @@
+.panel {
+  composes: panel from '../ui.module.css';
+  padding: 14px 17px;
+}
+.title {
+  margin: 0 0 9px;
+  color: #16243b;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.25px;
+}
+.searchBox {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 13px;
+  border: 1px solid #d8dde3;
+  border-radius: 8px;
+  color: #657286;
+}
+.searchIcon {
+  font-size: 22px;
+  line-height: 1;
+  transform: rotate(-25deg);
+}
+.searchInput {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #263449;
+  font: inherit;
+  font-size: 13px;
+}
+.searchInput::placeholder {
+  color: #98a1ae;
+}
+.categoryList {
+  display: flex;
+  gap: 7px;
+  margin: 10px 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.categoryList::-webkit-scrollbar {
+  display: none;
+}
+.categoryChip {
+  min-width: 66px;
+  height: 34px;
+  padding: 0 15px;
+  border: 0;
+  border-radius: 20px;
+  background: #f1f2f3;
+  color: #374254;
+  cursor: pointer;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.categorySelected {
+  background: #239db2;
+  color: #fff;
+}
+.productList {
+  display: flex;
+  flex-direction: column;
+}
+.productOption {
+  width: 100%;
+  min-height: 57px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 5px 10px;
+  border: 0;
+  border-radius: 9px;
+  background: #fff;
+  text-align: left;
+  cursor: pointer;
+}
+.productOption:hover,
+.productChosen {
+  background: #e8f5f7;
+}
+.productArrow {
+  color: #627185;
+  font-size: 24px;
+}
+.selectedProduct {
+  margin-top: 10px;
+  padding: 0;
+}
+.selectedFood {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 7px 10px;
+  border-radius: 10px;
+  background: #eef7f8;
+}
+.selectedEmoji {
+  width: 96px;
+  height: 62px;
+  background: transparent;
+  font-size: 46px;
+}
+.selectedName {
+  font-size: 14px;
+}
+.selectedMeta {
+  font-size: 12px;
+}
+.amountField {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 10px;
+  color: #43536a;
+  font-size: 13px;
+}
+.amountField input {
+  height: 43px;
+  padding: 0 13px;
+  border: 1px solid #d8dee5;
+  border-radius: 9px;
+  color: #1d2b41;
+  font: inherit;
+  font-size: 16px;
+}
+.nutritionStrip {
+  margin-top: 9px;
+  padding: 11px 13px;
+  border-radius: 9px;
+  background: #eaf4f5;
+  color: #33475a;
+  font-size: 13px;
+}
+.nutritionStrip span {
+  padding: 0 3px;
+  color: #91a5ad;
+}
+.addActions {
+  display: flex;
+  gap: 9px;
+  margin-top: 10px;
+}
+.primaryButton {
+  min-height: 48px;
+  flex: 1;
+  border: 0;
+  border-radius: 8px;
+  background: #239db2;
+  color: #fff;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 700;
+}
+.primaryButton:hover {
+  background: #16889e;
+}
+.todayButton {
+  min-width: 128px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 1px solid #d8dee5;
+  border-radius: 8px;
+  color: #40516a;
+  font-size: 13px;
+}
+.todayButton:first-letter {
+  color: #58708d;
+  font-size: 21px;
+}
+.afterAdd {
+  margin-top: 10px;
+  padding: 11px 13px;
+  border-radius: 9px;
+  background: #eef7f8;
+  color: #24354a;
+  font-size: 12px;
+}
+.afterAdd span {
+  padding: 0 4px;
+  color: #1d99ae;
+}
+.afterAdd strong {
+  color: #17253b;
+}
+.emptyState {
+  composes: emptyState from '../ui.module.css';
+}
+@media (max-width: 800px) {
+  .panel {
+    padding: 10px;
+    border-radius: 11px;
+  }
+  .title {
+    margin-bottom: 7px;
+    font-size: 15px;
+  }
+  .searchBox {
+    height: 34px;
+  }
+  .searchInput {
+    font-size: 12px;
+  }
+  .categoryList {
+    gap: 5px;
+    margin: 8px 0 6px;
+  }
+  .categoryChip {
+    min-width: 0;
+    height: 29px;
+    padding: 0 13px;
+    font-size: 10px;
+  }
+  .productOption {
+    min-height: 47px;
+    gap: 9px;
+    padding: 3px 5px;
+  }
+  .productArrow {
+    font-size: 20px;
+  }
+  .selectedProduct {
+    margin-top: 6px;
+  }
+  .selectedFood {
+    min-height: 51px;
+    gap: 9px;
+    padding: 4px 6px;
+  }
+  .selectedEmoji {
+    width: 59px;
+    height: 43px;
+    font-size: 31px;
+  }
+  .selectedName {
+    font-size: 11px;
+  }
+  .selectedMeta {
+    font-size: 9px;
+  }
+  .amountField {
+    margin-top: 6px;
+    font-size: 11px;
+  }
+  .amountField input {
+    height: 32px;
+    padding: 0 9px;
+    font-size: 12px;
+  }
+  .nutritionStrip {
+    margin-top: 6px;
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+  .addActions {
+    gap: 6px;
+    margin-top: 6px;
+  }
+  .primaryButton {
+    min-height: 36px;
+    font-size: 11px;
+  }
+  .todayButton {
+    min-width: 84px;
+    gap: 5px;
+    font-size: 10px;
+  }
+  .todayButton:first-letter {
+    font-size: 15px;
+  }
+  .afterAdd {
+    margin-top: 6px;
+    padding: 7px 8px;
+    font-size: 9px;
+  }
+  .afterAdd span {
+    padding: 0 2px;
+  }
+}

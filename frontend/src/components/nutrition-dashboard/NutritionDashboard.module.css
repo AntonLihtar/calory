@@ -1,0 +1,177 @@
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+.metricCard {
+  composes: panel from '../ui.module.css';
+  position: relative;
+  min-height: 136px;
+  padding: 14px 17px 25px;
+  overflow: hidden;
+}
+.metricCard h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  color: #16243b;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.25px;
+}
+.metricIcon {
+  color: var(--metric);
+  font-size: 23px;
+  line-height: 1;
+}
+.metricReadout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 10px;
+}
+.metricReadout p {
+  margin: 0;
+  color: #168da4;
+  white-space: nowrap;
+}
+.metricReadout p strong {
+  font:
+    800 29px/1 Manrope,
+    sans-serif;
+  letter-spacing: -1px;
+}
+.metricReadout p span {
+  font-size: 13px;
+}
+.remaining {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  color: #768396;
+  font-size: 11px;
+  white-space: nowrap;
+}
+.remaining strong {
+  color: #17253b;
+  font-size: 13px;
+}
+.progress {
+  position: absolute;
+  right: 48px;
+  bottom: 16px;
+  left: 17px;
+  height: 13px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #e8f1f2;
+}
+.progress span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--metric);
+}
+.percent {
+  position: absolute;
+  right: 14px;
+  bottom: 12px;
+  color: var(--metric);
+  font-size: 13px;
+  font-weight: 700;
+}
+.teal {
+  --metric: #239db2;
+}
+.pink {
+  --metric: #fa777d;
+}
+.yellow {
+  --metric: #f5bf36;
+}
+.blue {
+  --metric: #64b1f5;
+}
+@media (max-width: 800px) {
+  .dashboard {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
+  }
+  .metricCard {
+    min-height: 123px;
+    padding: 9px 9px 24px;
+    border-radius: 10px;
+  }
+  .teal {
+    grid-column: 1 / -1;
+    min-height: 96px;
+    padding: 8px 12px 21px;
+  }
+  .metricCard h2 {
+    gap: 6px;
+    font-size: 11px;
+  }
+  .metricIcon {
+    font-size: 17px;
+  }
+  .metricReadout {
+    display: block;
+    margin-top: 5px;
+  }
+  .metricReadout p strong {
+    font-size: 23px;
+  }
+  .metricReadout p span {
+    font-size: 11px;
+  }
+  .remaining {
+    align-items: flex-start;
+    gap: 0;
+    margin-top: 5px;
+    font-size: 9px;
+  }
+  .remaining strong {
+    font-size: 11px;
+  }
+  .progress {
+    right: 31px;
+    bottom: 11px;
+    left: 9px;
+    height: 8px;
+  }
+  .percent {
+    right: 7px;
+    bottom: 7px;
+    font-size: 10px;
+  }
+  .teal h2 {
+    font-size: 13px;
+  }
+  .teal .metricIcon {
+    font-size: 19px;
+  }
+  .teal .metricReadout {
+    display: flex;
+    align-items: center;
+    margin-top: 3px;
+  }
+  .teal .metricReadout p strong {
+    font-size: 27px;
+  }
+  .teal .remaining {
+    align-items: flex-end;
+    margin: 0;
+  }
+  .teal .progress {
+    right: 47px;
+    bottom: 10px;
+    left: 12px;
+  }
+  .teal .percent {
+    right: 11px;
+    bottom: 6px;
+  }
+}
