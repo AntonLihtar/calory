@@ -4,7 +4,6 @@
   gap: 14px;
 }
 .metricCard {
-  composes: panel from '../ui.module.css';
   position: relative;
   min-height: 136px;
   padding: 14px 17px 25px;

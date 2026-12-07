@@ -1,4 +1,5 @@
 import type { NutritionTotals } from '../../entities/diary/model'
+import ui from '../ui.module.css'
 import styles from './NutritionDashboard.module.css'
 
 export function NutritionDashboard({ totals }: { totals: NutritionTotals }) {
@@ -56,7 +57,7 @@ function MetricCard({
           : styles.blue
 
   return (
-    <article className={`${styles.metricCard} ${colorClass}`}>
+    <article className={`${ui.panel} ${styles.metricCard} ${colorClass}`}>
       <h2>
         <span className={styles.metricIcon} aria-hidden="true">
           {icon}

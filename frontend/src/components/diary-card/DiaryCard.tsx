@@ -6,7 +6,7 @@ import styles from './DiaryCard.module.css'
 export function DiaryCard({ compact = false }: { compact?: boolean }) {
   const { entries, totals, removeEntry } = useNutrition()
   return (
-    <section className={styles.panel}>
+    <section className={`${ui.panel} ${styles.panel}`}>
       <div className={styles.heading}>
         <h2>{compact ? 'Сегодня в дневнике' : 'Записи за день'}</h2>
         <span className={styles.entryCount}>{entries.length}</span>

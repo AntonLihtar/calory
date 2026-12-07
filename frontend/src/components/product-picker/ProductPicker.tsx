@@ -38,7 +38,7 @@ export function ProductPicker({ catalogOnly = false }: { catalogOnly?: boolean }
   const listVisible = catalogOnly || query.length > 0
 
   return (
-    <section className={styles.panel}>
+    <section className={`${ui.panel} ${styles.panel}`}>
       <h2 className={styles.title}>
         {catalogOnly ? 'Каталог продуктов' : 'Добавить питание'}
       </h2>

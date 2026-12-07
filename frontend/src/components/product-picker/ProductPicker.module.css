@@ -1,5 +1,4 @@
 .panel {
-  composes: panel from '../ui.module.css';
   padding: 14px 17px;
 }
 .title {
@@ -189,9 +188,6 @@
 }
 .afterAdd strong {
   color: #17253b;
-}
-.emptyState {
-  composes: emptyState from '../ui.module.css';
 }
 @media (max-width: 800px) {
   .panel {
